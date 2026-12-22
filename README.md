@@ -10,7 +10,7 @@ To reproduce key transcriptomic analyses from published Parkinson's disease pape
 ## Figures
 | Script | Paper and figure | Data source |
 |---|---|---|
-| van-den-hurk/van_den_hurk_figures.R | van den Hurk, Figs 2D–F, 3A, 3E/F; GO analysis for Fig 4 | Paper's supplementary table |
+| van-den-hurk/van_den_hurk_figures.R | van den Hurk, Figs 2D–F, 3A, 3E/F; Fig 4 (network built in Cytoscape) | Paper's supplementary table |
 | gomez-garre/gomez_garre_figures.R | Gómez-Garre, Figs 2 and 3 | Values reported in the paper and supplement |
 
 The van den Hurk analysis starts from gene-level supplementary data. The Gómez-Garre figures are redrawn from reported values, since raw counts are available only on request.
