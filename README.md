@@ -13,6 +13,11 @@ To reproduce key transcriptomic analyses from published Parkinson's disease pape
 | van-den-hurk/van_den_hurk_figures.R | van den Hurk, Figs 2D–F, 3A, 3E/F; GO analysis for Fig 4 | Paper's supplementary table |
 
 
+## How to run (van den Hurk)
+1. Download the gene-level supplementary table from the [paper](https://doi.org/10.1038/s41531-022-00400-0).
+2. Save it as `van-den-hurk/data/vandenHurk_paper_data.xlsx`.
+3. In RStudio, open the script, set the working directory to the source file location and run it.
+
 ## Tools
 R (ggplot2, pheatmap, fgsea, msigdbr), Cytoscape
 
